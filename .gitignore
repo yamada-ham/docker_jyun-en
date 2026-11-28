@@ -1,0 +1,11 @@
+.DS_Store
+*:Zone.Identifier
+
+/.env
+
+# WordPress 本体・調査対象のサイト一式
+/src/*
+!/src/.gitkeep
+
+/nginx/volumes/*
+!/nginx/volumes/.gitkeep

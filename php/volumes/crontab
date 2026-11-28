@@ -1,0 +1,5 @@
+# m h dom mon dow user command
+# ※ /etc/cron.d 形式のため実行ユーザーの指定が必要。最終行の後に改行を入れること
+
+# WP-Cron を OS の cron で回したい場合（wp-config.php に define('DISABLE_WP_CRON', true); を追加してから有効化）
+# * * * * * www-data cd /var/www/html && /usr/local/bin/wp cron event run --due-now >> /dev/null 2>&1
